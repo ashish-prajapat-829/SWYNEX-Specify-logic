@@ -1,0 +1,13 @@
+PYTHON REFERENCE-MODEL VALIDATION
+Command: python validation/validate_logic.py
+
+V01 normal: expected=1, observed=1, PASS
+V02 missing input_b: expected=REJECT, observed=REJECT, PASS
+V03 input_a=2: expected=REJECT, observed=REJECT, PASS
+Summary: 3/3 reference-model checks passed.
+
+EDA PLAYGROUND / RTL SIMULATION EVIDENCE
+Simulator selected in the captured EDA Playground screen: Icarus Verilog 12.0.
+The console screenshot shows the VCD file opening successfully and the beginning of the vector output.
+The EPWave screenshot displays the complete 16-vector sweep. output_y is asserted only for vector 7, matching T08 (reset=0, enable=1, input_a=1, input_b=1).
+The console screenshot is a viewport capture and does not show all 16 printed rows at once. The full vector sequence is visible in the waveform.

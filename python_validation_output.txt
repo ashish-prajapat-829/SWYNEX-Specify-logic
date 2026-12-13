@@ -1,0 +1,6 @@
+V01 normal: expected=1, observed=1, PASS
+V02 missing input: input_b is missing
+V02 missing input: expected=REJECT, observed=REJECT, PASS
+V03 invalid binary: input_a=2 is not binary
+V03 invalid binary: expected=REJECT, observed=REJECT, PASS
+Validation summary: 3/3 tests passed.

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,"Normal input: reset=0, enable=1, input_a=1, input_b=1",Output = 1,Output = 1,PASS,evidence/run_log.txt
+V02,Missing input: input_b is empty,Reject input / report missing required field,Rejected: input_b is missing,PASS,evidence/run_log.txt
+V03,Constraint violation: input_a=2 (only 0/1 allowed),Reject input / report non-binary value,Rejected: input_a=2 is not binary,PASS,evidence/run_log.txt
